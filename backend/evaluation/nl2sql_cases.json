@@ -1,0 +1,14 @@
+[
+  {"id":"sql-01","question":"客户数量是多少？","intent":"customer_count","row_key":"value","expected":59},
+  {"id":"sql-02","question":"消费最高的客户是谁？","intent":"top_customer","row_key":"total","expected":49.62},
+  {"id":"sql-03","question":"销量最高的音乐类型是什么？","intent":"genre_quantity_ranking","row_key":"quantity","expected":835},
+  {"id":"sql-04","question":"各国家销售额排名","intent":"country_sales","row_key":"total","expected":523.06},
+  {"id":"sql-05","question":"音乐商店总销售额是多少？","intent":"store_revenue","row_key":"value","expected":2328.60},
+  {"id":"sql-06","question":"音乐商店有多少张订单？","intent":"invoice_count","row_key":"value","expected":412},
+  {"id":"sql-07","question":"音乐商店客单价是多少？","intent":"average_invoice","row_key":"value","expected":5.65},
+  {"id":"sql-08","question":"销量最高的艺术家是谁？","intent":"top_artist","row_key":"quantity","expected":140},
+  {"id":"sql-09","question":"销量最高的专辑是什么？","intent":"top_album","row_key":"quantity","expected":27},
+  {"id":"sql-10","question":"各音乐类型销售额排名","intent":"genre_revenue_ranking","row_key":"revenue","expected":826.65},
+  {"id":"sql-11","question":"美国销售额是多少？","intent":"country_revenue","row_key":"value","expected":523.06},
+  {"id":"sql-12","question":"加拿大客户数量是多少？","intent":"country_customer_count","row_key":"value","expected":8}
+]

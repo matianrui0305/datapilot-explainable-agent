@@ -1,0 +1,6 @@
+# 可选：中文稠密向量二阶段重排（BAAI/bge-small-zh-v1.5）
+# 会额外下载 PyTorch（约 2 GB）与模型权重；不安装时系统自动使用
+# BM25 + 稀疏 TF-IDF 排序，基础检索与演示不受影响。
+# 安装：backend\.venv\Scripts\python.exe -m pip install -r backend/requirements-optional.txt
+# 启用：在 backend/.env 设 DENSE_EMBEDDING_ENABLED=true
+sentence-transformers==6.0.1

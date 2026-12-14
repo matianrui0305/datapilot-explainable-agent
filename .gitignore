@@ -1,0 +1,36 @@
+# Credentials and local state
+.env
+.env.*
+!.env.example
+!.env_template
+**/.venv*/
+**/venv/
+**/node_modules/
+**/__pycache__/
+**/.pytest_cache/
+*.py[cod]
+*.log
+*.db
+*.db-*
+*.sqlite*
+data/users/
+upload_files/
+study_library/
+work_space/
+backend/data/user/
+backend/data/uploads/
+backend/data/datasets/
+outputs/unused-test-session-*
+*.zip
+.DS_Store
+Thumbs.db
+
+secrets/
+artifacts/
+
+# Local application materials and optional third-party texts
+/docs/scholarship/
+/README.original.md
+/backend/data/ohr_bench/sample.json
+/knowledge/ohr-*.txt
+/outputs/*.json

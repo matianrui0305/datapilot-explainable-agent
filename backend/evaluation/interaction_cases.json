@@ -1,0 +1,37 @@
+[
+  {
+    "id": "interaction-01",
+    "type": "hybrid",
+    "question": "华东区 2024 年销售额是多少，同时统计口径是什么？",
+    "answer_contains": "316000",
+    "document": "metric_definition.md"
+  },
+  {
+    "id": "interaction-02",
+    "type": "follow_up",
+    "first_question": "各国家销售额排名",
+    "question": "那第二名呢？",
+    "answer_contains": "Canada"
+  },
+  {
+    "id": "interaction-03",
+    "type": "calculation",
+    "question": "订单金额 1000 元，退款金额 80 元，净销售额是多少？",
+    "answer_contains": "920.00",
+    "document": "metric_definition.md"
+  },
+  {
+    "id": "interaction-04",
+    "type": "scope_follow_up",
+    "first_question": "华东区 2024 年销售额是多少？",
+    "question": "那华南呢？",
+    "answer_contains": "185000.00"
+  },
+  {
+    "id": "interaction-05",
+    "type": "scope_follow_up",
+    "first_question": "美国销售额是多少？",
+    "question": "那加拿大呢？",
+    "answer_contains": "303.96"
+  }
+]

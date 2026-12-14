@@ -1,0 +1,12 @@
+[
+  {"id":"rag-01","question":"论文说明 retrieval-augmented generation 和 self-memory 有什么关系？","document":"academic/2305.02437v3","answer_contains":"Self-Memory"},
+  {"id":"rag-02","question":"论文中 JRC-Acquis、XSum 和 BigPatent 的实验结果是什么？","document":"academic/2305.02437v3","answer_contains":"JRC-Acquis"},
+  {"id":"rag-03","question":"协议说明发生争议时由 Maine 的什么法院管辖？","document":"administration/DUDE_1f31d620634896d8c87d7665e8ca1e13","answer_contains":"Maine","answer_contains_any":["Maine","缅因"]},
+  {"id":"rag-04","question":"协议说明双方是否放弃 jury trial 权利？","document":"administration/DUDE_1f31d620634896d8c87d7665e8ca1e13","answer_contains":"jury","answer_contains_any":["jury","陪审团"]},
+  {"id":"rag-05","question":"财务报告说明 named defendant lawsuits 涉及大约多少名 individual claimants？","document":"finance/3M_2023Q2_10Q","answer_contains":"151,000"},
+  {"id":"rag-06","question":"JPMorgan 报告中的 International metrics 和 Asia-Pacific 净收入是多少？","document":"finance/JPMORGAN_2022Q2_10Q","answer_contains":"Asia-Pacific"},
+  {"id":"rag-07","question":"开发合同第 7.1 条对 representations warranties 和 authority 如何说明？","document":"law/CnsPharmaceuticalsInc_20200326_8-K_EX-10.1_12079626_EX-10.1_Development Agreement","answer_contains":"authority","answer_contains_any":["authority","授权","权力"]},
+  {"id":"rag-08","question":"绵羊喂养手册中的 feeding trough 如何防止羊跳进去？","document":"manual/DUDE_42db4414a5102e348c597841fdec10b5","answer_contains":"guard rail","answer_contains_any":["guard rail","护栏"]},
+  {"id":"rag-09","question":"Lenovo 用户手册说明去哪里获得 latest documents？","document":"manual/t480_ug_en","answer_contains":"support.lenovo.com"},
+  {"id":"rag-10","question":"教材文档中绿色银行建设处于什么发展阶段？","document":"textbook/omnidocbench_docstructbench_dianzishu_zhongwenzaixian-o.O-63678132.pdf_161","answer_contains":"十三五"}
+]

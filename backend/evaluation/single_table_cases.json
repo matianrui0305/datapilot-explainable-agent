@@ -1,0 +1,12 @@
+[
+  {"id":"basic-sql-01","question":"客户数量是多少？","intent":"customer_count","table":"Customer","row_key":"value","expected":59},
+  {"id":"basic-sql-02","question":"音乐商店总销售额是多少？","intent":"store_revenue","table":"Invoice","row_key":"value","expected":2328.60},
+  {"id":"basic-sql-03","question":"音乐商店有多少张订单？","intent":"invoice_count","table":"Invoice","row_key":"value","expected":412},
+  {"id":"basic-sql-04","question":"音乐商店客单价是多少？","intent":"average_invoice","table":"Invoice","row_key":"value","expected":5.65},
+  {"id":"basic-sql-05","question":"美国客户数量是多少？","intent":"country_customer_count","table":"Customer","row_key":"value","expected":13},
+  {"id":"basic-sql-06","question":"加拿大客户数量是多少？","intent":"country_customer_count","table":"Customer","row_key":"value","expected":8},
+  {"id":"basic-sql-07","question":"巴西客户数量是多少？","intent":"country_customer_count","table":"Customer","row_key":"value","expected":5},
+  {"id":"basic-sql-08","question":"法国客户数量是多少？","intent":"country_customer_count","table":"Customer","row_key":"value","expected":5},
+  {"id":"basic-sql-09","question":"德国客户数量是多少？","intent":"country_customer_count","table":"Customer","row_key":"value","expected":4},
+  {"id":"basic-sql-10","question":"英国客户数量是多少？","intent":"country_customer_count","table":"Customer","row_key":"value","expected":3}
+]
